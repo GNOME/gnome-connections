@@ -44,10 +44,24 @@ namespace Connections {
             model = new GLib.ListStore (typeof (Connections.Connection));
         }
 
+        static bool opt_fullscreen;
+        static string[] opt_uris;
+        static string opt_file_import_uri;
+
+        const OptionEntry[] options = {
+            { "file", 'F', 0, GLib.OptionArg.FILENAME, null, N_ ("Open .vnc or .rdp file at the given PATH"), N_ ("PATH") },
+            { "fullscreen", 'f', 0, GLib.OptionArg.NONE, null, N_ ("Open in full screen"), null },
+            { null }
+        };
+
         public Application () {
             application = this;
 
             flags |= ApplicationFlags.HANDLES_COMMAND_LINE | ApplicationFlags.HANDLES_OPEN;
+
+            var parameter_string = _("A remote desktop client for the GNOME desktop environment");
+            set_option_context_parameter_string ("— " + parameter_string);
+            add_main_option_entries (options);
 
             settings = new GLib.Settings ("org.gnome.Connections");
 
@@ -235,42 +249,26 @@ namespace Connections {
             quit ();
         }
 
-        static bool opt_fullscreen;
-        static string[] opt_uris;
-        static string opt_file_import_uri;
-        const OptionEntry[] options = {
-            { "", 0, 0, GLib.OptionArg.STRING_ARRAY, ref opt_uris, N_ ("URL to connect"), null },
-            { "file", 'F', 0, GLib.OptionArg.FILENAME, ref opt_file_import_uri, N_ ("Open .vnc or .rdp file at the given PATH"), N_ ("PATH") },
-            { "fullscreen", 'f', 0, GLib.OptionArg.NONE, ref opt_fullscreen, N_("Open in full screen"), null },
-            { null }
-        };
         public override int command_line (GLib.ApplicationCommandLine cmdline) {
+            var options = cmdline.get_options_dict ();
+
+            opt_fullscreen = false;
             opt_uris = null;
             opt_file_import_uri = null;
-            opt_fullscreen = false;
 
-            var parameter_string = _("A remote desktop client for the GNOME desktop environment");
-            var opt_context = new OptionContext ("— " + parameter_string);
-            opt_context.add_main_entries (options, null);
-
-            try {
-                string[] args1 = cmdline.get_arguments ();
-                unowned string[] args2 = args1;
-                opt_context.parse (ref args2);
-            } catch (GLib.OptionError error) {
-                cmdline.printerr ("%s\n", error.message);
-
-                return 1;
-            }
+            options.lookup ("file", "^ay", out opt_file_import_uri);
+            options.lookup ("fullscreen", "b", out opt_fullscreen);
+            opt_uris = cmdline.get_arguments ()[1:];
 
             if (opt_uris != null && opt_uris.length > 1) {
                 cmdline.printerr (_("Too many command-line arguments specified.\n"));
 
                 return 1;
             }
+
             activate ();
 
-            if (opt_uris != null) {
+            if (opt_uris != null && opt_uris.length > 0) {
                 var uri = opt_uris[0];
 
                 // TODO: throw a notification if this fails.
