@@ -3,7 +3,7 @@ Name=Connections
 Exec=gnome-connections %U
 Terminal=false
 Type=Application
-Categories=GNOME;GTK;Utility;RemoteAccess;Network;
+Categories=GNOME;GTK;RemoteAccess;Network;Utility;
 # Translators: "windows" refers specifically to the Microsoft Windows brand,
 # not a desktop window or a pane of glass in the side of a building
 Keywords=vnc;rdp;remote;desktop;windows;support;access;view
