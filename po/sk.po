@@ -5,11 +5,11 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: gnome-connections gnome-3-38\n"
+"Project-Id-Version: gnome-connections master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-connections/"
 "issues\n"
 "POT-Creation-Date: 2026-12-02 10:17+0000\n"
-"PO-Revision-Date: 2026-04-29 22:52+0200\n"
+"PO-Revision-Date: 2026-12-26 16:30+0100\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -30,11 +30,11 @@ msgstr "Pripojenia"
 #. not a desktop window or a pane of glass in the side of a building
 #: data/org.gnome.Connections.desktop.in:9
 msgid "vnc;rdp;remote;desktop;windows;support;access;view"
-msgstr "vnc;rdp;vzdialená;plocha;windows;podpora;prístup;zobrazenie;zobraziť;"
+msgstr "vnc;rdp;vzdialená;plocha;okná;windows;podpora;prístup;zobrazenie;zobraziť;"
 
 #: data/org.gnome.Connections.metainfo.xml.in:8
 msgid "View and use other desktops"
-msgstr "Zobrazujte a používajte iné pracovné plochy"
+msgstr "Zobrazujte a ovládajte vzdialené pracovné plochy"
 
 #: data/org.gnome.Connections.metainfo.xml.in:10
 msgid ""
@@ -42,13 +42,13 @@ msgid ""
 "great way to access content or software on a different desktop operating "
 "system. It can also be used as a way to provide support to users who might "
 "need help."
-msgstr "Aplikácia Pripojenia vám umožňuje pripojiť sa k iným pracovným plochám a používať ich. Môžete tak získať prístup k obsahu alebo softvéru v inom operačnom systéme. Môžete tiež poskytovať podporu používateľom, ktorí potrebujú pomoc."
+msgstr "Aplikácia Pripojenia vám umožní pripojiť sa k vzdialeným pracovným plochám a ovládať ich. Získate tak prístup k súborom a aplikáciám v inom operačnom systéme. Môžete tiež na diaľku pomáhať iným používateľom."
 
 #: data/org.gnome.Connections.metainfo.xml.in:13
 msgid ""
 "A range of different operating systems can be connected to, including Linux "
 "and Windows desktops. You can also connect to virtual machines."
-msgstr "Môžete sa pripojiť k pracovným plochám rôznych operačných systémov vrátane systémov Linux a Windows. Môžete sa pripojiť aj k virtuálnym počítačom."
+msgstr "Môžete sa pripojiť k počítačom s rôznymi operačnými systémami vrátane systémov Linux a Windows, ako aj k virtuálnym počítačom."
 
 #: data/org.gnome.Connections.metainfo.xml.in:16
 msgid ""
@@ -65,7 +65,7 @@ msgstr "Vytvorenie pripojenia"
 
 #: data/org.gnome.Connections.metainfo.xml.in:27
 msgid "Connection Display"
-msgstr "Zobrazenie pripojenia"
+msgstr "Zobrazenie vzdialenej pracovnej plochy"
 
 #: data/org.gnome.Connections.metainfo.xml.in:31
 msgid "Preferences Window"
@@ -73,7 +73,7 @@ msgstr "Okno predvolieb"
 
 #: data/org.gnome.Connections.metainfo.xml.in:35
 msgid "A Windows Connection"
-msgstr "Pripojenie k systému Windows"
+msgstr "Pripojenie k počítaču so systémom Windows"
 
 #. developer_name tag deprecated with Appstream 1.0
 #: data/org.gnome.Connections.metainfo.xml.in:45
@@ -132,7 +132,7 @@ msgstr "Vrátiť späť"
 
 #: src/application.vala:264
 msgid "Too many command-line arguments specified.\n"
-msgstr "Bolo určených príliš veľa parametrov v príkazovom riadku.\n"
+msgstr "Na príkazovom riadku ste zadali príliš veľa argumentov.\n"
 
 #. Translators: %s => the timestamp of when the screenshot was taken.
 #: src/connection.vala:73
@@ -160,10 +160,7 @@ msgid ""
 "Connecting to “%s” for the first time. To be sure you're connecting to the "
 "machine it claims to be, please verify the fingerprints match. This process "
 "is only done once."
-msgstr ""
-"Prvé pripojenie k „%s“. Ak chcete mať istotu, že sa pripájate k počítaču, za "
-"ktorý sa vydáva, overte, či sa zhodujú jeho odtlačky. Tento úkon sa vykonáva "
-"len raz."
+msgstr "K počítaču „%s“ sa pripájate prvýkrát. Ak sa chcete uistiť, že sa pripájate k správnemu počítaču, skontrolujte, či sa odtlačky certifikátu zhodujú. Stačí to urobiť raz."
 
 #: src/dialogs.vala:347
 #, c-format
@@ -177,7 +174,7 @@ msgstr "Certifikát vzdialeného servera „%s“ sa nezhoduje s miestnou kópio
 msgid ""
 "The remote server “%s” requires the following authentication details to "
 "continue to connect:"
-msgstr "Vzdialený server „%s“ vyžaduje na pokračovanie v pripájaní nasledujúce overovacie údaje:"
+msgstr "Na pokračovanie v pripájaní vyžaduje vzdialený server „%s“ nasledujúce údaje na overenie totožnosti:"
 
 #. Translators: Showing size of widget as WIDTH×HEIGHT here.
 #: src/display-view.vala:155
@@ -217,7 +214,7 @@ msgstr "Typ pripojenia"
 
 #: src/ui/assistant.ui:63
 msgid "RDP (Standard, high performance)"
-msgstr "RDP (štandardný, vysoký výkon)"
+msgstr "RDP (štandardný protokol s vysokým výkonom)"
 
 #: src/ui/assistant.ui:72
 msgid "VNC (Legacy)"
@@ -233,7 +230,7 @@ msgstr "Pomocník"
 
 #: src/ui/assistant.ui:109 src/ui/dialog.ui:68 src/ui/dialog.ui:74
 msgid "Connect"
-msgstr "Pripojiť sa"
+msgstr "Pripojiť"
 
 #: src/ui/auth-notification.ui:39
 msgid "_Username"
@@ -276,7 +273,7 @@ msgid ""
 "the fingerprint can be verified in the <b>Settings>Sharing</b>\n"
 "panel or <b>Settings>System</b> panel under\n"
 "<b>Remote Desktop>Verify Encryption</b>."
-msgstr "V systéme Windows spustite certlm.msc alebo certmgr.msc\na skopírujte certifikát z cesty\n<b>Vzdialená plocha>Certifikáty</b> do súboru.\nPotom získajte jeho odtlačok pomocou\n„certutil.exe -hashfile file SHA256“.\n\nAk sa na pripojenom koncovom bode používa GNOME,\nodtlačok je možné overiť v paneli <b>Nastavenia>Zdieľanie</b>\nalebo v paneli <b>Nastavenia>Systém</b> pomocou položky\n<b>Vzdialená pracovná plocha>Overiť šifrovanie</b>."
+msgstr "V systéme Windows spustite certlm.msc alebo certmgr.msc\na skopírujte certifikát z cesty\n<b>Vzdialená plocha>Certifikáty</b> do súboru.\nPotom získajte jeho odtlačok pomocou\n„certutil.exe -hashfile súbor SHA256“.\n\nAk vzdialený počítač používa GNOME,\nodtlačok je možné overiť v paneli <b>Nastavenia>Zdieľanie</b>\nalebo v paneli <b>Nastavenia>Systém</b> pomocou položky\n<b>Vzdialená pracovná plocha>Overiť šifrovanie</b>."
 
 #: src/ui/dialog.ui:292
 msgid "Unexpected Certificate"
@@ -284,7 +281,7 @@ msgstr "Neočakávaný certifikát"
 
 #: src/ui/dialog.ui:334
 msgid "Delete Local Certificate"
-msgstr "Odstrániť lokálny certifikát"
+msgstr "Odstrániť miestny certifikát"
 
 #: src/ui/dialog.ui:387
 msgid "Authentication Required"
@@ -342,7 +339,7 @@ msgstr "Ukončiť"
 #: src/ui/kbd-shortcuts-window.ui:59
 msgctxt "shortcut window"
 msgid "Connection Display"
-msgstr "Zobrazenie pripojenia"
+msgstr "Zobrazenie vzdialenej pracovnej plochy"
 
 #: src/ui/kbd-shortcuts-window.ui:66
 msgctxt "shortcut window"
@@ -355,21 +352,21 @@ msgstr "Vitajte v aplikácii Pripojenia"
 
 #: src/ui/onboarding-dialog.ui:43
 msgid "Click next to learn about remote desktop."
-msgstr "Kliknutím na tlačidlo Ďalší sa dozviete viac o vzdialenej ploche."
+msgstr "Kliknutím na šípku doprava sa dozviete viac o vzdialenej pracovnej ploche."
 
 #: src/ui/onboarding-dialog.ui:50
 msgid "Access other desktops"
-msgstr "Získajte prístup k iným pracovným plochám"
+msgstr "Prístup k iným pracovným plochám"
 
 #: src/ui/onboarding-dialog.ui:51
 msgid ""
 "Connections allows viewing the screens of other desktops. They can also be "
 "controlled using the pointer and keyboard."
-msgstr "Aplikácia Pripojenia umožňuje zobrazovať obrazovky iných pracovných plôch. Môžete ich tiež ovládať pomocou ukazovateľa a klávesnice."
+msgstr "V aplikácii Pripojenia môžete zobraziť vzdialené pracovné plochy a ovládať ich pomocou ukazovateľa a klávesnice."
 
 #: src/ui/onboarding-dialog.ui:58
 msgid "Connect to different operating systems"
-msgstr "Pripojte sa k rôznym operačným systémom"
+msgstr "Pripojenie k rôznym operačným systémom"
 
 #: src/ui/onboarding-dialog.ui:59
 msgid "You can access Linux, Mac, and Windows desktops."
@@ -384,13 +381,11 @@ msgstr "Vyžaduje sa nastavenie"
 msgid ""
 "Remote desktop typically needs to be enabled on the computer you want to "
 "connect to."
-msgstr ""
-"Vzdialená plocha musí byť obvykle povolená na počítači, ku ktorému sa chcete "
-"pripojiť."
+msgstr "Na počítači, ku ktorému sa chcete pripojiť, zvyčajne treba povoliť vzdialenú pracovnú plochu."
 
 #: src/ui/onboarding-dialog.ui:74
 msgid "Start by creating your first connection"
-msgstr "Začnite vytvorením prvého pripojenia"
+msgstr "Začnite tým, že vytvoríte svoje prvé pripojenie"
 
 #: src/ui/onboarding-dialog.ui:75
 msgid ""
@@ -432,7 +427,7 @@ msgstr "Režim zmeny mierky"
 
 #: src/ui/topbar.ui:18 src/ui/topbar.ui:22
 msgid "New"
-msgstr "Nové"
+msgstr "Nové pripojenie"
 
 #: src/ui/topbar.ui:40 src/ui/topbar.ui:44
 msgid "Application Menu"
@@ -452,7 +447,7 @@ msgstr "Ponuka zobrazenia"
 
 #: src/ui/topbar.ui:150 src/ui/topbar.ui:155
 msgid "Disconnect"
-msgstr "Odpojiť sa"
+msgstr "Odpojiť"
 
 #: src/ui/topbar.ui:177 src/ui/topbar.ui:230
 msgid "Keyboard Shortcuts"
@@ -522,7 +517,7 @@ msgstr "Rýchle obnovovanie"
 
 #: src/ui/window.ui:53
 msgid "Click the add button to create your first connection"
-msgstr "Kliknutím na tlačidlo Pridať vytvorte prvé pripojenie"
+msgstr "Prvé pripojenie vytvoríte kliknutím na tlačidlo so znamienkom plus."
 
 #: src/vnc-connection.vala:150
 msgid "Couldn’t parse the file"
@@ -533,7 +528,7 @@ msgstr "Nepodarilo sa analyzovať súbor"
 #: src/vnc-connection.vala:168 src/vnc-connection.vala:173
 #, c-format
 msgid "VNC File is missing key “%s”"
-msgstr "Súboru VNC chýba kľúč „%s“"
+msgstr "V súbore VNC chýba kľúč „%s“"
 
 #~ msgid "URL to connect"
 #~ msgstr "URL na pripojenie"
