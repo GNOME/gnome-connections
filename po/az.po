@@ -1,25 +1,23 @@
 # Azerbaijani translation for gnome-connections.
 # Copyright (C) 2026 gnome-connections's COPYRIGHT HOLDER
 # This file is distributed under the same license as the gnome-connections package.
-# Ramal Rahimov <jhoaluman@gmail.com>, 2026.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: gnome-connections\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-07 07:25+0000\n"
-"PO-Revision-Date: 2026-10-19 02:29+0300\n"
-"Last-Translator: Ramal Rəhimov <jhoaluman@gmail.com>\n"
-"Language-Team: Azerbaijani <contact@azelinux.com>\n"
+"Project-Id-Version: gnome-connections gnome-50\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-connections/issues\n"
+"POT-Creation-Date: 2026-12-02 10:17+0000\n"
+"PO-Revision-Date: 2026-12-26 04:35+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: data/org.gnome.Connections.desktop.in:2
-#: data/org.gnome.Connections.metainfo.xml.in:7 src/application.vala:92
-#: src/ui/topbar.ui:9 src/ui/window.ui:5 src/window.vala:123
+#: data/org.gnome.Connections.desktop.in:2 data/org.gnome.Connections.metainfo.xml.in:7 src/application.vala:106 src/ui/topbar.ui:9 src/ui/window.ui:5 src/window.vala:123
 msgid "Connections"
 msgstr "Bağlantılar"
 
@@ -27,40 +25,23 @@ msgstr "Bağlantılar"
 #. not a desktop window or a pane of glass in the side of a building
 #: data/org.gnome.Connections.desktop.in:9
 msgid "vnc;rdp;remote;desktop;windows;support;access;view"
-msgstr ""
-"vnc;rdp;remote;desktop;windows;support;access;view;uzaq;masaüstü;dəstək;çıxış;baxış;"
+msgstr "vnc;rdp;uzaq;masaüstü;dəstək;giriş;baxış;remote;desktop;windows;support;access;view;"
 
 #: data/org.gnome.Connections.metainfo.xml.in:8
 msgid "View and use other desktops"
 msgstr "Digər masaüstlərinə baxın və onlardan istifadə edin"
 
 #: data/org.gnome.Connections.metainfo.xml.in:10
-msgid ""
-"Connections allows you to connect to and use other desktops. This can be a "
-"great way to access content or software on a different desktop operating "
-"system. It can also be used as a way to provide support to users who might "
-"need help."
-msgstr ""
-"Bağlantılar digər masaüstlərinə qoşulmağa və onlardan istifadə etməyə imkan "
-"verir. Bu, fərqli masaüstü əməliyyat sistemindəki məzmuna və ya proqram "
-"təminatına çıxış əldə etmək üçün əla üsul ola bilər. Həmçinin köməyə ehtiyacı"
-" olan istifadəçilərə dəstək göstərmək üçün də istifadə edilə bilər."
+msgid "Connections allows you to connect to and use other desktops. This can be a great way to access content or software on a different desktop operating system. It can also be used as a way to provide support to users who might need help."
+msgstr "“Bağlantılar” digər masaüstlərinə qoşulmağa və onlardan istifadə etməyə imkan verir. Bu, başqa əməliyyat sistemindəki məzmuna və ya proqramlara daxil olmaq üçün əla yol ola bilər. Köməyə ehtiyacı olan istifadəçilərə dəstək göstərmək üçün də istifadə edilə bilər."
 
 #: data/org.gnome.Connections.metainfo.xml.in:13
-msgid ""
-"A range of different operating systems can be connected to, including Linux "
-"and Windows desktops. You can also connect to virtual machines."
-msgstr ""
-"Linux və Windows masaüstləri daxil olmaqla müxtəlif əməliyyat sistemlərinə "
-"qoşulmaq mümkündür. Həmçinin virtual maşınlara da qoşula bilərsiniz."
+msgid "A range of different operating systems can be connected to, including Linux and Windows desktops. You can also connect to virtual machines."
+msgstr "Linux və Windows masaüstləri də daxil olmaqla müxtəlif əməliyyat sistemlərinə qoşulmaq mümkündür. Virtual maşınlara da qoşula bilərsiniz."
 
 #: data/org.gnome.Connections.metainfo.xml.in:16
-msgid ""
-"Connections uses the widely supported VNC and RDP protocols, and one of these"
-" must be enabled on the desktop that you want to connect to."
-msgstr ""
-"Bağlantılar geniş dəstəklənən VNC və RDP protokollarından istifadə edir və "
-"qoşulmaq istədiyiniz masaüstündə onlardan biri aktiv olmalıdır."
+msgid "Connections uses the widely supported VNC and RDP protocols, and one of these must be enabled on the desktop that you want to connect to."
+msgstr "“Bağlantılar” geniş dəstəklənən VNC və RDP protokollarından istifadə edir; qoşulmaq istədiyiniz masaüstündə onlardan biri aktiv olmalıdır."
 
 #: data/org.gnome.Connections.metainfo.xml.in:23
 msgid "Create a Connection"
@@ -72,17 +53,16 @@ msgstr "Bağlantı ekranı"
 
 #: data/org.gnome.Connections.metainfo.xml.in:31
 msgid "Preferences Window"
-msgstr "Tənzimləmələr pəncərəsi"
+msgstr "Seçimlər pəncərəsi"
 
 #: data/org.gnome.Connections.metainfo.xml.in:35
 msgid "A Windows Connection"
 msgstr "Windows bağlantısı"
 
 #. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.Connections.metainfo.xml.in:45
-#: data/org.gnome.Connections.metainfo.xml.in:47
+#: data/org.gnome.Connections.metainfo.xml.in:45 data/org.gnome.Connections.metainfo.xml.in:47
 msgid "The GNOME Project"
-msgstr "GNOME Layihəsi"
+msgstr "GNOME layihəsi"
 
 #: data/org.gnome.Connections.xml:5
 msgid "Remote Desktop (VNC) file"
@@ -96,57 +76,53 @@ msgstr "Sil"
 msgid "Properties"
 msgstr "Xüsusiyyətlər"
 
-#: src/application.vala:88
-msgid "translator-credits"
-msgstr "Ramal Rəhimov <jhoaluman@gmail.com>"
+#: src/application.vala:52
+msgid "Open .vnc or .rdp file at the given PATH"
+msgstr "Verilmiş YOL üzrə .vnc və ya .rdp faylını aç"
 
-#: src/application.vala:89 src/application.vala:252
+#: src/application.vala:52
+msgid "PATH"
+msgstr "YOL"
+
+#: src/application.vala:53
+msgid "Open in full screen"
+msgstr "Tam ekranda aç"
+
+#: src/application.vala:62 src/application.vala:103
 msgid "A remote desktop client for the GNOME desktop environment"
 msgstr "GNOME masaüstü mühiti üçün uzaq masaüstü müştərisi"
 
-#: src/application.vala:161
+#: src/application.vala:102
+msgid "translator-credits"
+msgstr "Ramal Rahimov <jhonaluman@gmail.com>"
+
+#: src/application.vala:175
 #, c-format
 msgid "Couldn’t open file of unknown mime type %s"
-msgstr "Naməlum MIME növlü %s faylını açmaq mümkün olmadı"
+msgstr "Naməlum %s mime növlü faylı açmaq mümkün olmadı"
 
-#: src/application.vala:192
+#: src/application.vala:206
 #, c-format
 msgid "Connection to “%s” has been deleted"
 msgstr "“%s” bağlantısı silindi"
 
-#: src/application.vala:195
+#: src/application.vala:209
 msgid "Undo"
-msgstr "Qaytar"
+msgstr "Geri qaytar"
 
-#: src/application.vala:242
-msgid "URL to connect"
-msgstr "Qoşulmaq üçün URL"
-
-#: src/application.vala:243
-msgid "Open .vnc or .rdp file at the given PATH"
-msgstr "Göstərilən YOL üzrə .vnc və ya .rdp faylını aç"
-
-#: src/application.vala:243
-msgid "PATH"
-msgstr "YOL"
-
-#: src/application.vala:244
-msgid "Open in full screen"
-msgstr "Tam ekranda aç"
-
-#: src/application.vala:267
+#: src/application.vala:264
 msgid "Too many command-line arguments specified.\n"
-msgstr "Həddindən çox əmr sətri arqumenti göstərilib.\n"
+msgstr "Çox sayda əmr sətri arqumenti göstərilib.\n"
 
 #. Translators: %s => the timestamp of when the screenshot was taken.
 #: src/connection.vala:73
 #, c-format
 msgid "Screenshot from %s"
-msgstr "%s tarixli ekran şəkli"
+msgstr "Ekran görüntüsü, %s"
 
 #: src/connection.vala:88
 msgid "Screenshot taken"
-msgstr "Ekran şəkli çəkildi"
+msgstr "Ekran görüntüsü çəkildi"
 
 #. Translators: Open is a verb
 #: src/connection.vala:91
@@ -156,36 +132,22 @@ msgstr "Aç"
 #: src/connection.vala:208
 #, c-format
 msgid "Authentication failed: %s"
-msgstr "Autentifikasiya uğursuz oldu: %s"
+msgstr "Kimlik doğrulaması uğursuz oldu: %s"
 
 #: src/dialogs.vala:313
 #, c-format
-msgid ""
-"Connecting to “%s” for the first time. To be sure you're connecting to the "
-"machine it claims to be, please verify the fingerprints match. This process "
-"is only done once."
-msgstr ""
-"“%s” qurğusuna ilk dəfə qoşulursunuz. Doğru maşına qoşulduğunuzdan əmin olmaq"
-" üçün lütfən, barmaq izlərinin uyğun gəldiyini yoxlayın. Bu proses yalnız bir"
-" dəfə edilir."
+msgid "Connecting to “%s” for the first time. To be sure you're connecting to the machine it claims to be, please verify the fingerprints match. This process is only done once."
+msgstr "“%s” kompüterinə ilk dəfə qoşulursunuz. Doğru kompüterə qoşulduğunuzdan əmin olmaq üçün barmaq izlərinin uyğun gəldiyini yoxlayın. Bu proses yalnız bir dəfə edilir."
 
 #: src/dialogs.vala:347
 #, c-format
-msgid ""
-"The remote server “%s” certificate doesn't match local copy. It may be "
-"someone's pretending to be the server."
-msgstr ""
-"“%s” uzaq serverinin sertifikatı yerli nüsxə ilə uyğun gəlmir. Kimsə özünü "
-"server kimi təqdim edə bilər."
+msgid "The remote server “%s” certificate doesn't match local copy. It may be someone's pretending to be the server."
+msgstr "“%s” uzaq serverinin sertifikatı yerli nüsxə ilə uyğun gəlmir. Ola bilsin, kimsə özünü server kimi təqdim edir."
 
 #: src/dialogs.vala:387
 #, c-format
-msgid ""
-"The remote server “%s” requires the following authentication details to "
-"continue to connect:"
-msgstr ""
-"“%s” uzaq serveri qoşulmağa davam etmək üçün aşağıdakı autentifikasiya "
-"təfərrüatlarını tələb edir:"
+msgid "The remote server “%s” requires the following authentication details to continue to connect:"
+msgstr "Qoşulmağa davam etmək üçün “%s” uzaq serveri bu kimlik doğrulama məlumatlarını tələb edir:"
 
 #. Translators: Showing size of widget as WIDTH×HEIGHT here.
 #: src/display-view.vala:155
@@ -202,14 +164,13 @@ msgid "_Close"
 msgstr "_Bağla"
 
 #. Translators: Combo item for resizing remote desktop to window's size
-#: src/rdp-preferences-window.vala:49 src/ui/spice-preferences.ui:67
-#: src/ui/vnc-preferences.ui:107
+#: src/rdp-preferences-window.vala:49 src/ui/spice-preferences.ui:67 src/ui/vnc-preferences.ui:107
 msgid "Resize desktop"
 msgstr "Masaüstünün ölçüsünü dəyiş"
 
 #: src/topbar.vala:58 src/ui/topbar.ui:245
 msgid "Take Screenshot"
-msgstr "Ekran şəkli çək"
+msgstr "Ekran görüntüsü çək"
 
 #: src/topbar.vala:62 src/ui/topbar.ui:203 src/ui/topbar.ui:207
 msgid "Fullscreen"
@@ -217,7 +178,7 @@ msgstr "Tam ekran"
 
 #: src/ui/assistant.ui:26
 msgid "Enter the network identifier of the remote desktop to connect to:"
-msgstr "Qoşulmaq üçün uzaq masaüstünün şəbəkə identifikatorunu daxil edin:"
+msgstr "Qoşulmaq istədiyiniz uzaq masaüstünün şəbəkə identifikatorunu daxil edin:"
 
 #: src/ui/assistant.ui:53
 msgid "Connection Type"
@@ -255,8 +216,7 @@ msgstr "_Şifrə"
 msgid "Sign In"
 msgstr "Daxil ol"
 
-#. Translators: The dialog with this title is shown to the user before opening
-#. the connection if needed (e.g. certificate confirmation).
+#. Translators: The dialog with this title is shown to the user before opening the connection if needed (e.g. certificate confirmation).
 #: src/ui/dialog.ui:18
 msgid "Open Connection"
 msgstr "Bağlantını aç"
@@ -267,7 +227,7 @@ msgstr "Yoxla"
 
 #: src/ui/dialog.ui:105 src/ui/dialog.ui:616
 msgid "Cancel"
-msgstr "Ləğv et"
+msgstr "İmtina et"
 
 #: src/ui/dialog.ui:144
 msgid "Verify Fingerprint"
@@ -286,16 +246,16 @@ msgid ""
 "panel or <b>Settings>System</b> panel under\n"
 "<b>Remote Desktop>Verify Encryption</b>."
 msgstr ""
-"Windows-da certlm.msc və ya certmgr.msc işə salın\n"
+"Windows-da certlm.msc və ya certmgr.msc işlədin\n"
 "və sertifikatı\n"
 "<b>Remote Desktop>Certificates</b> bölməsindən fayla kopyalayın.\n"
-"Sonra onun barmaq izini\n"
-"\"certutil.exe -hashfile fayl SHA256\" ilə əldə edin.\n"
+"Sonra onun barmaq izini bu əmrlə əldə edin:\n"
+"\"certutil.exe -hashfile file SHA256\".\n"
 "\n"
-"Qoşulan tərəfdə GNOME istifadə olunursa,\n"
-"barmaq izi <b>Tənzimləmələr>Paylaşım</b>\n"
-"panelində və ya <b>Tənzimləmələr>Sistem</b> panelində\n"
-"<b>Uzaq masaüstü>Şifrələməni yoxla</b> bölməsində yoxlanıla bilər."
+"Qoşulduğunuz kompüterdə GNOME istifadə olunursa,\n"
+"barmaq izini <b>Tənzimləmələr>Paylaşma</b>\n"
+"və ya <b>Tənzimləmələr>Sistem</b> panelində\n"
+"<b>Uzaq masaüstü>Şifrələməni yoxla</b> bölməsində yoxlaya bilərsiniz."
 
 #: src/ui/dialog.ui:292
 msgid "Unexpected Certificate"
@@ -307,7 +267,7 @@ msgstr "Yerli sertifikatı sil"
 
 #: src/ui/dialog.ui:387
 msgid "Authentication Required"
-msgstr "Autentifikasiya tələb olunur"
+msgstr "Kimlik doğrulaması tələb olunur"
 
 #: src/ui/dialog.ui:439
 msgid "Username…"
@@ -326,12 +286,12 @@ msgid ""
 "Domain field is commonly optional and can be\n"
 "left empty."
 msgstr ""
-"Domen sahəsi adətən ixtiyaridir və\n"
+"Domen sahəsi adətən istəyə bağlıdır və\n"
 "boş saxlanıla bilər."
 
 #: src/ui/dialog.ui:642
 msgid "Authenticate"
-msgstr "Autentifikasiya et"
+msgstr "Kimliyi doğrula"
 
 #: src/ui/kbd-shortcuts-window.ui:18
 msgctxt "shortcut window"
@@ -370,7 +330,7 @@ msgstr "Tam ekran"
 
 #: src/ui/onboarding-dialog.ui:42 src/ui/window.ui:52
 msgid "Welcome to Connections"
-msgstr "Bağlantılara xoş gəlmisiniz"
+msgstr "“Bağlantılar”a xoş gəlmisiniz"
 
 #: src/ui/onboarding-dialog.ui:43
 msgid "Click next to learn about remote desktop."
@@ -378,15 +338,11 @@ msgstr "Uzaq masaüstü haqqında öyrənmək üçün “Növbəti” düyməsin
 
 #: src/ui/onboarding-dialog.ui:50
 msgid "Access other desktops"
-msgstr "Digər masaüstlərinə çıxış"
+msgstr "Digər masaüstlərinə giriş"
 
 #: src/ui/onboarding-dialog.ui:51
-msgid ""
-"Connections allows viewing the screens of other desktops. They can also be "
-"controlled using the pointer and keyboard."
-msgstr ""
-"Bağlantılar digər masaüstlərinin ekranlarına baxmağa imkan verir. Onlar "
-"həmçinin göstərici və klaviatura ilə idarə edilə bilər."
+msgid "Connections allows viewing the screens of other desktops. They can also be controlled using the pointer and keyboard."
+msgstr "“Bağlantılar” digər masaüstlərinin ekranlarına baxmağa imkan verir. Onları siçan göstəricisi və klaviatura ilə idarə etmək də mümkündür."
 
 #: src/ui/onboarding-dialog.ui:58
 msgid "Connect to different operating systems"
@@ -394,56 +350,47 @@ msgstr "Müxtəlif əməliyyat sistemlərinə qoşulun"
 
 #: src/ui/onboarding-dialog.ui:59
 msgid "You can access Linux, Mac, and Windows desktops."
-msgstr "Linux, Mac və Windows masaüstlərinə çıxış əldə edə bilərsiniz."
+msgstr "Linux, Mac və Windows masaüstlərinə daxil ola bilərsiniz."
 
 #: src/ui/onboarding-dialog.ui:66
 msgid "Setup is required"
 msgstr "Quraşdırma tələb olunur"
 
 #: src/ui/onboarding-dialog.ui:67
-msgid ""
-"Remote desktop typically needs to be enabled on the computer you want to "
-"connect to."
-msgstr ""
-"Uzaq masaüstü adətən qoşulmaq istədiyiniz kompüterdə aktivləşdirilməlidir."
+msgid "Remote desktop typically needs to be enabled on the computer you want to connect to."
+msgstr "Adətən qoşulmaq istədiyiniz kompüterdə uzaq masaüstü aktivləşdirilməlidir."
 
 #: src/ui/onboarding-dialog.ui:74
 msgid "Start by creating your first connection"
-msgstr "İlk bağlantınızı yaradaraq başlayın"
+msgstr "İlk bağlantınızı yaratmaqla başlayın"
 
 #: src/ui/onboarding-dialog.ui:75
-msgid ""
-"To begin, you will need the address of the computer you want to connect to."
+msgid "To begin, you will need the address of the computer you want to connect to."
 msgstr "Başlamaq üçün qoşulmaq istədiyiniz kompüterin ünvanı lazım olacaq."
 
-#: src/ui/rdp-preferences.ui:9 src/ui/spice-preferences.ui:9
-#: src/ui/vnc-preferences.ui:9
+#: src/ui/rdp-preferences.ui:9 src/ui/spice-preferences.ui:9 src/ui/vnc-preferences.ui:9
 msgid "Connection preferences"
-msgstr "Bağlantı tənzimləmələri"
+msgstr "Bağlantı seçimləri"
 
-#: src/ui/rdp-preferences.ui:22 src/ui/spice-preferences.ui:22
-#: src/ui/vnc-preferences.ui:22
+#: src/ui/rdp-preferences.ui:22 src/ui/spice-preferences.ui:22 src/ui/vnc-preferences.ui:22
 msgid "Address"
 msgstr "Ünvan"
 
-#: src/ui/rdp-preferences.ui:37 src/ui/spice-preferences.ui:37
-#: src/ui/vnc-preferences.ui:37
+#: src/ui/rdp-preferences.ui:37 src/ui/spice-preferences.ui:37 src/ui/vnc-preferences.ui:37
 msgid "Name"
 msgstr "Ad"
 
-#: src/ui/rdp-preferences.ui:53 src/ui/spice-preferences.ui:68
-#: src/ui/vnc-preferences.ui:108
+#: src/ui/rdp-preferences.ui:53 src/ui/spice-preferences.ui:68 src/ui/vnc-preferences.ui:108
 msgid "Fit window"
 msgstr "Pəncərəyə sığdır"
 
-#: src/ui/rdp-preferences.ui:54 src/ui/spice-preferences.ui:69
-#: src/ui/vnc-preferences.ui:109
+#: src/ui/rdp-preferences.ui:54 src/ui/spice-preferences.ui:69 src/ui/vnc-preferences.ui:109
 msgid "Original size"
 msgstr "Orijinal ölçü"
 
 #: src/ui/spice-preferences.ui:52 src/ui/vnc-preferences.ui:73
 msgid "Enable audio"
-msgstr "Səsi aktivləşdir"
+msgstr "Audionu aktivləşdir"
 
 #: src/ui/spice-preferences.ui:60 src/ui/vnc-preferences.ui:100
 msgid "Scale mode"
@@ -535,15 +482,14 @@ msgstr "Sürətli yeniləmə"
 
 #: src/ui/window.ui:53
 msgid "Click the add button to create your first connection"
-msgstr "İlk bağlantınızı yaratmaq üçün əlavə et düyməsinə klikləyin"
+msgstr "İlk bağlantınızı yaratmaq üçün əlavə etmə düyməsinə klikləyin"
 
 #: src/vnc-connection.vala:150
 msgid "Couldn’t parse the file"
 msgstr "Faylı təhlil etmək mümkün olmadı"
 
 #. Translators: %s is a VNC file key
-#: src/vnc-connection.vala:158 src/vnc-connection.vala:163
-#: src/vnc-connection.vala:168 src/vnc-connection.vala:173
+#: src/vnc-connection.vala:158 src/vnc-connection.vala:163 src/vnc-connection.vala:168 src/vnc-connection.vala:173
 #, c-format
 msgid "VNC File is missing key “%s”"
-msgstr "VNC faylında “%s” açarı yoxdur"
+msgstr "VNC faylında “%s” açarı çatışmır"
